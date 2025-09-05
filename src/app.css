@@ -1,0 +1,13 @@
+@import url('https://fonts.googleapis.com/css2?family=Audiowide&family=Geist:wght@100..900&display=swap');
+
+@import 'tailwindcss';
+
+@theme {
+    --font-sans : "Geist", "sans-serif";
+    --font-tech  : "Audiowide", "sans-serif" ;
+}
+@layer base {
+    body {
+        @apply font-sans bg-[url(bg_labo.png)] bg-red-500 ;
+    }
+}
